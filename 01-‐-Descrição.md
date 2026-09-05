@@ -6,7 +6,7 @@ A escolha da temática se dá através de uma complexidade encontrada no trabalh
 
 ## Descrição do Sistema
  
-O** Obra a Vista **tem como finalidade facilitar o registro do dia a dia de uma obra para o mestre de obra, como também o acompanhamento do engenheiro. Por meio do sistema, o **engenheiro** terá as seguintes funcionalidades:
+O **Obra a Vista** tem como finalidade facilitar o registro do dia a dia de uma obra para o mestre de obra, como também o acompanhamento do engenheiro. Por meio do sistema, o **engenheiro** terá as seguintes funcionalidades:
 
 · Cadastrar novas obras;
 · Cadastrar novos mestres de obra;
