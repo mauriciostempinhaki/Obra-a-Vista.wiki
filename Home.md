@@ -18,8 +18,6 @@
 
 06 - [Relação 1xN](./../wiki/06---Relação-1xN)
 
-07 - [Relação NxN](./../wiki/07-Relação-Muitos-para-Muitos-(NxN))
-
-08 - [AJAX](./../wiki/08-‐-Ajax)
+07 - [Relação NxN com AJAX](./../wiki/07-Relação-Muitos-para-Muitos-(NxN))
 
 [Mantenedores](./../wiki/Mantenedores)
