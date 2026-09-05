@@ -1,44 +1,35 @@
 ## Tema do Sistema
 
-O **Medical Records System** é um sistema de gerenciamento de prontuários médicos voltado para clínicas e consultórios. Ele foi criado para resolver o problema comum de desorganização no controle de consultas, exames e histórico clínico de pacientes. O sistema surge como uma ferramenta essencial para otimizar esses processos e aumentar a transparência na administração médica.
+O **Obra a Vista** é um sistema de gestão de obras de construção civil, voltado para construtoras, com o fim de resolver problemas de organização de registros da evolução da obra. Dessa forma, o “Obra a Vista” foi desenvolvido para facilitar o acompanhamento diário das obras e dos relatórios mensais.
+A escolha da temática se dá através de uma complexidade encontrada no trabalho do meu irmão, ao realizar, em seu dia a dia, o registro das obras, no qual os mestres de obras registram as atividades no aplicativo WhatsApp.
 
-Este tema é relevante pois a digitalização de prontuários ainda é um desafio para muitas clínicas de pequeno e médio porte, que ainda dependem de processos manuais e suscetíveis a erros. A centralização dessas informações em um sistema web pode impactar diretamente na qualidade do atendimento ao paciente e na eficiência operacional da clínica.
 
 ## Descrição do Sistema
  
-O **Medical Records System** oferece um conjunto de funcionalidades distribuídas entre três perfis de usuário, cada um com responsabilidades bem definidas:
- 
-### Administrador
-O administrador possui acesso total ao sistema e é responsável pela gestão dos usuários. Ele pode:
- 
-- Cadastrar e gerenciar médicos e secretárias;
-- Acessar todas as funcionalidades do sistema;
-- Monitorar o uso geral da plataforma.
- 
-### Secretaria
-A secretária é responsável pela operação administrativa da clínica. Ela pode:
- 
-- Cadastrar e editar pacientes;
-- Cadastrar médicos;
-- Agendar consultas vinculando médico e paciente;
-- Realizar upload de documentos e exames dos pacientes;
-- **Não possui acesso** ao conteúdo dos prontuários médicos após o upload.
- 
-### Médico
-O médico é responsável pelo acompanhamento clínico dos pacientes. Ele pode:
- 
-- Visualizar apenas os pacientes vinculados às suas consultas;
-- Registrar e atualizar prontuários médicos;
-- Visualizar documentos e exames enviados pela secretaria;
-- Buscar pacientes de forma rápida via busca assíncrona.
+O** Obra a Vista **tem como finalidade facilitar o registro do dia a dia de uma obra para o mestre de obra, como também o acompanhamento do engenheiro. Por meio do sistema, o **engenheiro** terá as seguintes funcionalidades:
+
+· Cadastrar novas obras;
+· Cadastrar novos mestres de obra;
+· Designar o mestre de obras responsável pela obra;
+· Visualizar fotos e registros realizados pelo mestre de obras;
+· Gerar relatórios do avanço da obra;
+· Registrar a finalização ou a exclusão da obra;
+· Consultar o histórico de uma obra.
+
+O **mestre de obras** terá as seguintes funcionalidades:
+
+· Visualizar as obras nas quais ele está registrado;
+· Registrar fotos da obra;
+· Registrar relatórios da obra.
+
 
 ## Impacto Esperado
 
-Com a implementação do **Medical Records System**, espera-se que clínicas e consultórios tenham um gerenciamento mais eficiente de seus pacientes e prontuários, reduzindo erros no registro de informações clínicas. O sistema permitirá que médicos e administradores acessem rapidamente o histórico de cada paciente, seus exames e documentos, melhorando a qualidade do atendimento e aumentando a segurança no armazenamento de dados sensíveis. Com isso, a clínica poderá operar de forma mais organizada e profissional.
+Por meio deste aplicativo **Obra a Vista**, tem como pretensão facilitar o dia a dia de uma construtora, fornecendo uma forma simplificada de acompanhar as obras e gerar relatórios mensais.
 
 ## Requisitos Técnicos
 
-As tecnologias utilizadas no desenvolvimento do **Medical Records System** foram definidas com base nas exigências da disciplina, nas necessidades do projeto e na familiaridade da equipe com as ferramentas:
+As tecnologias utilizadas no desenvolvimento do **Obra a Vista** foram definidas com base nas exigências da disciplina, nas necessidades do projeto e na familiaridade da equipe com as ferramentas:
  
 - **Docker e Docker Compose:** Garantem que o projeto rode em qualquer máquina sem necessidade de configurações manuais de ambiente.
 - **PHP:** Linguagem principal do projeto, utilizada no padrão MVC orientado a objetos conforme exigido pela disciplina.
